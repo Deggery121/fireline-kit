@@ -8,7 +8,7 @@ This repository holds only the built web app that GitHub Pages serves. The sourc
 
 Fireline Kit is a pocket field aid for wildland fire. It puts the calculators, logs, forms and reference books
 a crew uses on the line into one fast app that works without signal. The goal is a tool you can use under
-stress: big buttons, few taps, paper-form layouts you already know, and nothing that needs an account.
+stress: big buttons, few taps, paper-form layouts you already know, and nothing that needs an account (crew sharing is optional).
 
 ## Audience
 
@@ -50,10 +50,11 @@ crew bosses, ICT5/ICT4, TFLDs). It is built for ground personnel, not dispatch o
 
 - **A field aid, not an official source.** Always check the official publication and follow your agency's
   direction. Not an NWCG, USFS, DOI or NWS product.
-- **Your data stays on your device.** There are no accounts, no cloud sync and nothing is uploaded. Crew
-  sharing is a preview only and is not live.
+- **Your data stays on your device** unless you choose to share it. Everything works without an account.
+  Optional crew sharing (Google sign-in) sends only the incidents and weather logs you tap Share on, and
+  only approved members of your crew can see them. Live location sharing is off.
 - **Android first.** The phone app is the main target; this web version is the first live test.
-- **Not included:** dispatch or resource ordering, live crew tracking, maps, or payroll submission.
+- **Not included:** dispatch or resource ordering, live crew tracking (built but switched off), maps, or payroll submission.
   Printed forms are for you to check, sign and turn in the usual way.
 
 ## How to use
