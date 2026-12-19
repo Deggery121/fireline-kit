@@ -31,6 +31,11 @@ Weather data comes live from the National Weather Service API (api.weather.gov).
 Barlow and Barlow Condensed, Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow),
 licensed under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
 
+## Icons
+
+Interface icons are drawn from Lucide (https://lucide.dev), Copyright (c) Lucide Contributors,
+licensed under the ISC License (`src/ui/icons.tsx` carries the path data; license text in `assets/Lucide-ISC.txt`).
+
 ## Open-source libraries
 
 The web bundle includes open-source packages, including React, React Native, React Native Web, Expo

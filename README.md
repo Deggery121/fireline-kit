@@ -8,7 +8,7 @@ This repository holds only the built web app that GitHub Pages serves. The sourc
 
 Fireline Kit is a pocket field aid for wildland fire. It puts the calculators, logs, forms and reference books
 a crew uses on the line into one fast app that works without signal. The goal is a tool you can use under
-stress: big buttons, few taps, paper-form layouts you already know, and nothing that needs an account.
+stress: big buttons, few taps, paper-form layouts you already know, and nothing that needs an account (crew sharing is optional).
 
 ## Audience
 
@@ -50,20 +50,23 @@ crew bosses, ICT5/ICT4, TFLDs). It is built for ground personnel, not dispatch o
 
 - **A field aid, not an official source.** Always check the official publication and follow your agency's
   direction. Not an NWCG, USFS, DOI or NWS product.
-- **Your data stays on your device.** There are no accounts, no cloud sync and nothing is uploaded. Crew
-  sharing is a preview only and is not live.
+- **Your data stays on your device** unless you choose to share it. Everything works without an account.
+  Optional crew sharing (Google sign-in) sends only the incidents and weather logs you tap Share on, and
+  only approved members of your crew can see them. Live location sharing is off.
 - **Android first.** The phone app is the main target; this web version is the first live test.
-- **Not included:** dispatch or resource ordering, live crew tracking, maps, or payroll submission.
+- **Not included:** dispatch or resource ordering, live crew tracking (built but switched off), maps, or payroll submission.
   Printed forms are for you to check, sign and turn in the usual way.
 
 ## How to use
 
 1. Open **https://deggery121.github.io/fireline-kit/** in Chrome on your phone or computer.
 2. Optional: in Chrome's menu, tap **Add to Home screen** so it opens like an app.
-3. Go to **Settings and more** and enter your name. It fills the observer and "prepared by" boxes.
-4. Tap **+ Incident** to start an incident. The incident screen holds its weather logs, CTRs, 214 log,
-   spot requests and organizer.
-5. Use the bottom tabs any time: **HOME, INCIDENTS, NWS WX, IRPG, MEDICAL, TOOLS, REFS**.
+3. Tap the gear on **HOME** to open Settings: enter your name (it fills the observer and "prepared by" boxes),
+   and pick Light, Dark or Match phone for the theme.
+4. Tap **Start an incident** on HOME. HOME then shows that incident's quick logging (weather reading,
+   214 activity log, crew time, size-up) and the calculators. Tap the incident's name for all its records;
+   **Switch** changes the active incident.
+5. Use the bottom tabs any time: **HOME, WEATHER, IRPG, MEDICAL, REFS**.
 6. To print or send a form, open it and tap the PDF button, then print or share the file.
 
 **About your data on the web version:** it is saved in this browser on this device only. Clearing your browser
