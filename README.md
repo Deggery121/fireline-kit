@@ -61,10 +61,12 @@ crew bosses, ICT5/ICT4, TFLDs). It is built for ground personnel, not dispatch o
 
 1. Open **https://deggery121.github.io/fireline-kit/** in Chrome on your phone or computer.
 2. Optional: in Chrome's menu, tap **Add to Home screen** so it opens like an app.
-3. Go to **Settings and more** and enter your name. It fills the observer and "prepared by" boxes.
-4. Tap **+ Incident** to start an incident. The incident screen holds its weather logs, CTRs, 214 log,
-   spot requests and organizer.
-5. Use the bottom tabs any time: **HOME, INCIDENTS, NWS WX, IRPG, MEDICAL, TOOLS, REFS**.
+3. Tap the gear on **HOME** to open Settings: enter your name (it fills the observer and "prepared by" boxes),
+   and pick Light, Dark or Match phone for the theme.
+4. Tap **Start an incident** on HOME. HOME then shows that incident's quick logging (weather reading,
+   214 activity log, crew time, size-up) and the calculators. Tap the incident's name for all its records;
+   **Switch** changes the active incident.
+5. Use the bottom tabs any time: **HOME, WEATHER, IRPG, MEDICAL, REFS**.
 6. To print or send a form, open it and tap the PDF button, then print or share the file.
 
 **About your data on the web version:** it is saved in this browser on this device only. Clearing your browser
