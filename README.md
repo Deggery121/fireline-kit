@@ -40,6 +40,10 @@ crew bosses, ICT5/ICT4, TFLDs). It is built for ground personnel, not dispatch o
 - Draft lift check.
 - Coordinate converter (DD, DDM, DMS; longitude is always West).
 
+**Files (offline)**
+- Files shelf for PDFs and GeoPDF maps (up to 250 MB each), kept in this browser.
+- Receive files from the Android app with no signal: join its Wi-Fi by QR code, download in Safari, then import.
+
 **References (offline)**
 - IRPG 2025 (PMS 461) as page images, searchable, by printed page number.
 - Yellow Book (PMS 902, May 2025) page images, searchable, plus fillable Appendix A forms.

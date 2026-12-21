@@ -39,5 +39,6 @@ licensed under the ISC License (`src/ui/icons.tsx` carries the path data; licens
 ## Open-source libraries
 
 The web bundle includes open-source packages, including React, React Native, React Native Web, Expo
-and pdf-lib (MIT License) and react-native-svg (MIT License). Their license texts are in each package
+pdf-lib (MIT License), react-native-svg (MIT License) and qrcode-generator by Kazuhiko Arase (MIT License;
+"QR Code" is a registered trademark of DENSO WAVE INCORPORATED). Their license texts are in each package
 under `node_modules/` after `npm ci`.
