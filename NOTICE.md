@@ -42,3 +42,9 @@ The web bundle includes open-source packages, including React, React Native, Rea
 pdf-lib (MIT License), react-native-svg (MIT License) and qrcode-generator by Kazuhiko Arase (MIT License;
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED). Their license texts are in each package
 under `node_modules/` after `npm ci`.
+
+The website's GeoPDF map viewer uses PDF.js by Mozilla (Apache License 2.0), served from `pdfjs/` with
+its license in `pdfjs/LICENSE`. The Android app draws maps with Android's built-in PDF renderer.
+
+Background maps on the crew map: USGS Topo from The National Map, U.S. Geological Survey (public domain).
+Map coordinates for older TerraGo GeoPDFs are converted from UTM with the standard transverse Mercator formulas.
