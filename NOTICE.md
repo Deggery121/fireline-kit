@@ -36,6 +36,9 @@ licensed under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
 Interface icons are drawn from Lucide (https://lucide.dev), Copyright (c) Lucide Contributors,
 licensed under the ISC License (`src/ui/icons.tsx` carries the path data; license text in `assets/Lucide-ISC.txt`).
 
+The Google Play and App Store marks (`src/ui/GetApp.tsx`) are drawn from Simple Icons (https://simpleicons.org, CC0-1.0).
+The marks are trademarks of Google LLC and Apple Inc., which do not endorse this app.
+
 ## Open-source libraries
 
 The web bundle includes open-source packages, including React, React Native, React Native Web, Expo
