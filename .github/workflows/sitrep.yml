@@ -1,0 +1,39 @@
+# Copies NICC's daily situation report (a public PDF) into sitrep/latest.json, which the app reads.
+# Source: scripts/sitrep in the private code repo; the web build copies it here. Edit it there, not here.
+name: Situation report
+on:
+  schedule:
+    - cron: '25 13-19 * * *'   # NICC posts around 0730 Mountain; later runs catch late or corrected reports
+    - cron: '25 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sitrep.yml', '.github/sitrep/**', 'sitrep/**']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: sitrep
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: node .github/sitrep/fetch.mjs sitrep/latest.json
+      - name: Publish when the report changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add sitrep/latest.json
+          git diff --cached --quiet && { echo "No change."; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update situation report'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # A push made with the job's own token doesn't start a Pages build, so ask for one.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
