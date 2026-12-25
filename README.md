@@ -21,7 +21,7 @@ crew bosses, ICT5/ICT4, TFLDs). It is built for ground personnel, not dispatch o
 - PIG (probability of ignition) calculator from the 2025 IRPG tables. Day and night rules, shading, aspect, slope.
 - Belt weather log per incident: dry/wet bulb, RH from the printed belt-weather tables, wind, site details. Readings can carry a PIG.
 - Spot weather forecast request (WS Form D-1), pre-filled from your log, printable as PDF.
-- NWS fire weather zone lookup by GPS or ZIP *(phone app only for now; the web version shows sample text)*.
+- NWS fire weather zone lookup by GPS or ZIP.
 - National situation report (NICC) as text with an area filter, saved for no signal, and a link to NASA FIRMS.
 
 **Incidents and reporting**
